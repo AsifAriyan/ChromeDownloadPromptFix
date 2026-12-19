@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Chrome Download Prompt Fix</string>
+    <string name="xposed_description">Auto-confirms Chrome\'s "Download from this site?" trust prompt while keeping Safe Browsing malware warnings active.</string>
+</resources>
